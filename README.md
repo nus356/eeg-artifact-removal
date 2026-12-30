@@ -38,11 +38,11 @@ does not detect or does not remove.
 
 ## Results (before cleaning)
 
-![Squiggly viewer, original, 0–10 s](results/squiggly_original_0-10s.png)
+![Squiggly viewer, original, 0–10 s](squiggly_original_0-10s.png)
 
-![Noise checks](results/noise_checks.png)
+![Noise checks](noise_checks.png)
 
-![Spectra of flagged channels](results/flagged_spectra.png)
+![Spectra of flagged channels](flagged_spectra.png)
 
 ### Noise that Squiggly did not flag
 - **60 Hz line noise on the back of the head:** P3 (53×), Pz (40×), P4 (69×), P8 (72×) and
